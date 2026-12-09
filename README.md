@@ -19,21 +19,6 @@
 
 ![Untitled design (1)](https://github.com/user-attachments/assets/9a441318-824c-4bb0-8936-b46f685716d2)
 
-> *actually, I am trying to recreate svelte framework from stratch https://github.com/Laaouatni/laaWebComponentLibrary, without npm, libraries, bundlers... *why not?!*
-
----
-
-<div align="left">
-  
-## Right now, I am focused now on:
-- Free Time: ESP32 with HTTP/WS (Learning) <br>
-![esp32-500x500-80x80](https://github.com/user-attachments/assets/bc4edf66-7382-4e15-a123-34dcee7993e9)
-
-
-- School:    ARDUINO -> https://www.tinkercad.com/users/3eC5gZvvAcy?type=circuits
-
-</div>
-
 ---
 
 ### maybe you saw me there on Stack Overflow
