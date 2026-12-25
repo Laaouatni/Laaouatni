@@ -75,7 +75,6 @@ https://github.com/user-attachments/assets/2d0af63a-5da5-4b8e-8012-758bd0b0c316
 
 Generates interactive Mermaid diagrams from typed school subjects, topics, themes, and cross-disciplinary relationships. The data is currently stored in TypeScript rather than loaded from an external JSON file.
 
----
 
 ## Certifications and learning
 
