@@ -77,6 +77,26 @@ Generates interactive Mermaid diagrams from typed school subjects, topics, theme
 
 ---
 
+## Certifications and learning
+
+### freeCodeCamp
+
+- Responsive Web Design — November 2021
+- JavaScript Algorithms and Data Structures — February 2023
+- Front End Development Libraries — February 2023
+
+https://github.com/user-attachments/assets/85f99fed-dcef-4002-824e-071b1dd1d132
+
+The five [Responsive Web Design projects](https://github.com/Laaouatni/FreeCodeCamp-Responsive-Web-Design) cover a tribute page, survey form, product landing page, technical documentation page, and portfolio.
+
+Selected coursework:
+
+- [FreeCodeCamp-Front-End-Development-Libraries-Projects](https://github.com/Laaouatni/FreeCodeCamp-Front-End-Development-Libraries-Projects) — five Svelte/Tailwind applications, including a Markdown previewer, calculator, drum machine, random quote generator, and 25+5 clock.
+- [CppUnibgLearningForExam](https://github.com/Laaouatni/CppUnibgLearningForExam) — C++ linked-list practice and exam solutions.
+- [FreeCodeCamp-Data-Visualization-Projects](https://github.com/Laaouatni/FreeCodeCamp-Data-Visualization-Projects) — D3.js charts, heat map, choropleth, scatterplot, and treemap work.
+
+---
+
 ## Featured projects
 
 ### w11CSS
@@ -108,26 +128,6 @@ I intentionally preserved the original beginner-readable implementation instead 
 - [**meccanicAPP**](https://github.com/Laaouatni/meccanicAPP) — archived collection of ISO tolerance, spindle, feed, fitting, and G-code helpers. The calculations should be independently verified.
 - [**gcode.js**](https://github.com/Laaouatni/gcode.js) — archived JavaScript G-code library and simulator experiment.
 - [**Gcnc.svelte**](https://github.com/Laaouatni/Gcnc.svelte) — archived and incomplete visual G-code concept. The active prototype is on the `development` branch.
-
-## Certifications and learning
-
-### freeCodeCamp
-
-- Responsive Web Design — November 2021
-- JavaScript Algorithms and Data Structures — February 2023
-- Front End Development Libraries — February 2023
-
-https://github.com/user-attachments/assets/85f99fed-dcef-4002-824e-071b1dd1d132
-
-The five [Responsive Web Design projects](https://github.com/Laaouatni/FreeCodeCamp-Responsive-Web-Design) cover a tribute page, survey form, product landing page, technical documentation page, and portfolio.
-
-Selected coursework:
-
-- [FreeCodeCamp-Front-End-Development-Libraries-Projects](https://github.com/Laaouatni/FreeCodeCamp-Front-End-Development-Libraries-Projects) — five Svelte/Tailwind applications, including a Markdown previewer, calculator, drum machine, random quote generator, and 25+5 clock.
-- [CppUnibgLearningForExam](https://github.com/Laaouatni/CppUnibgLearningForExam) — C++ linked-list practice and exam solutions.
-- [FreeCodeCamp-Data-Visualization-Projects](https://github.com/Laaouatni/FreeCodeCamp-Data-Visualization-Projects) — D3.js charts, heat map, choropleth, scatterplot, and treemap work.
-
----
 
 ## Background
 
