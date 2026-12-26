@@ -1,4 +1,5 @@
 # Anas Laaouatni
+![Repository views](https://visitor-badge.laobi.icu/badge?page_id=Laaouatni/Laaouatni)
 
 ### Computer Engineering Student · Mechatronics Technician · Software Developer
 
@@ -9,7 +10,7 @@
 [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-Profile-F58025?style=for-the-badge&logo=stackoverflow)](https://stackoverflow.com/users/16385213/laaouatni-anas)
 [![freeCodeCamp](https://img.shields.io/badge/freeCodeCamp-Certifications-0A0A23?style=for-the-badge&logo=freecodecamp)](https://www.freecodecamp.org/laaouatni)
 <!--![](https://komarev.com/ghpvc/?username=Laaouatni)-->
-![Repository views](https://visitor-badge.laobi.icu/badge?page_id=Laaouatni/Laaouatni)
+
 
 I build software across the boundary between web applications and physical systems. My work combines JavaScript and TypeScript, C++ and embedded hardware, mechanical design, and CNC machining.
 
