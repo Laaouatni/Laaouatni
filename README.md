@@ -8,6 +8,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/laaouatni/)
 [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-Profile-F58025?style=for-the-badge&logo=stackoverflow)](https://stackoverflow.com/users/16385213/laaouatni-anas)
 [![freeCodeCamp](https://img.shields.io/badge/freeCodeCamp-Certifications-0A0A23?style=for-the-badge&logo=freecodecamp)](https://www.freecodecamp.org/laaouatni)
+![](https://komarev.com/ghpvc/?username=Laaouatni)
 
 I build software across the boundary between web applications and physical systems. My work combines JavaScript and TypeScript, C++ and embedded hardware, mechanical design, and CNC machining.
 
